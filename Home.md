@@ -1,0 +1,3 @@
+Welcome to the lidarsig wiki!
+本指南用于介绍如何使用sbdart模型
+代码使用Cygwin64调用sbadrt程序，下面对具体安装及调用步骤进行介绍
